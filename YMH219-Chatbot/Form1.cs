@@ -116,7 +116,7 @@ public partial class Form1 : Form
         _temizleDugme.Click += TemizleDugme_Click;
         Shown += (_, _) =>
         {
-            SohbeteEkle("Bot", "Merhaba! Ben ders asistanıyım. Bana bir şey sorabilirsin.", Color.DarkGreen);
+            SohbeteEkle("Bot", "Merhaba! Ben senin için geliştirilmiş bir asistanım. Nasıl yardımcı olabilirim", Color.DarkGreen);
             _girisKutu.Focus();
         };
         FormClosed += (_, _) =>
